@@ -1,0 +1,68 @@
+# Core ML/AI Libraries
+torch>=2.0.0
+torchvision>=0.15.0
+tensorflow>=2.12.0
+scikit-learn>=1.3.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Data Processing & Analysis
+geopandas>=0.13.0
+shapely>=2.0.0
+fiona>=1.9.0
+pyproj>=3.5.0
+
+# Optimization
+optuna>=3.2.0
+scipy>=1.10.0
+gymnasium>=0.28.0
+stable-baselines3>=2.0.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+folium>=0.14.0
+
+# Web Framework & Dashboard
+streamlit>=1.25.0
+fastapi>=0.100.0
+uvicorn>=0.23.0
+dash>=2.11.0
+dash-bootstrap-components>=1.4.0
+
+# Database
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+tqdm>=4.65.0
+jupyter>=1.0.0
+ipykernel>=6.25.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Development
+black>=23.7.0
+flake8>=6.0.0
+isort>=5.12.0
+
+# Explainable AI
+shap>=0.42.0
+xgboost>=1.7.0
+lime>=0.2.0.1
+
+# PDF Generation
+reportlab>=4.0.0
+
+# Optional: Geospatial
+rasterio>=1.3.0
+earthpy>=0.9.0
+
+# Optional: Advanced ML
+transformers>=4.30.0
+datasets>=2.14.0 
